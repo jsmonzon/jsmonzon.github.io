@@ -5,6 +5,14 @@ permalink: /blog/
 author_profile: true
 ---
 
+### Congrats Prof. Burke
+Let me know how those elbow patches work out for you
+<br/><img src='/images/burke.webp'>
+
+### Dinner at the Heidelberger Schloss
+No boar on the menu though...
+<br/><img src='/images/gruber.webp'>
+
 ### The Partycles win the coveted intramural cup
 Now we can graduate in peace
 <br/><img src='/images/vball_winner.webp'>
