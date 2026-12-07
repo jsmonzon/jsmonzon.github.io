@@ -11,7 +11,7 @@ Personal research website of J. Sebastian Monzon, built with Jekyll on GitHub Pa
 | Top menu | `_data/navigation.yml` |
 | Home page / bio | `_pages/about.md` |
 | Publications | `_pages/publications.md` and `_data/publications.yml` |
-| Leadership and Service | `_pages/talks.md` (served at `/leadership/`) |
+| Leadership and Service | `_pages/leadership.md` |
 | Teaching and Learning | `_pages/teaching.md` |
 | Photo blog | `_pages/blog.md` (photos in `images/`) |
 | Research summaries | `_portfolio/` |
