@@ -24,7 +24,7 @@ ___
 ## Undergraduate Teaching Assistant
 ### Yale University, 2021 - present
 
-Teaching has been a big part of my career in astronomy. I started tutoring as an undergraduate for UC Santa Cruz's [Academic Excellence Program](https://ace.science.ucsc.edu/) (ACE). ACE advances educational equity in STEM by engaging students in active learning, peer mentoring, skill-building, and community development. Now as a graduate student, I am passionate about creating learning environments that are specifically designed to help students engage with the material. I find the best way to learn something is to try and explain it to someone else.
+Teaching has been a big part of my career in astronomy. I started tutoring as an undergraduate for UC Santa Cruz's [Academic Excellence Program](https://ace.ucsc.edu/) (ACE). ACE advances educational equity in STEM by engaging students in active learning, peer mentoring, skill-building, and community development. Now as a graduate student, I am passionate about creating learning environments that are specifically designed to help students engage with the material. I find the best way to learn something is to try and explain it to someone else.
 
 Most recently, I had the pleasure of TAing for ASTR 330. The course is a higher-level Python computing course specific to astrophysics research. It's meant to provide students with practice building software for the analysis, manipulation, reduction, and visualization of astronomical data. See the [course website](https://astro-330.github.io/intro.html) for more information. Given that coding is such an important part of my day-to-day life, I am very interested in developing useful material for up-and-coming astronomers.
 
