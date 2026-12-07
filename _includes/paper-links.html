@@ -1,0 +1,11 @@
+{% comment %}
+  SciX link and citation count for one paper. Usage:
+    {% include paper-links.html id="shmr-2024" %}
+  `id` matches an entry in _data/publications.yml. Counts and the published
+  bibcode come from _data/citations.yml, updated weekly by
+  .github/workflows/update-citations.yml.
+{% endcomment %}
+{% assign p = site.data.publications | where: "id", include.id | first %}
+{% assign c = site.data.citations.papers[include.id] %}
+{% assign bib = c.bibcode | default: p.bibcode | url_encode %}
+<p class="paper-links">Read the paper on <a href="https://scixplorer.org/abs/{{ bib }}/abstract">SciX</a>{% if c %} · Cited by <a href="https://scixplorer.org/abs/{{ bib }}/citations">{{ c.count }}</a> <small>(updated {{ site.data.citations.updated | date: "%b %-d, %Y" }})</small>{% endif %}</p>

@@ -8,16 +8,16 @@ author_profile: true
 ## CENCA BRIDGE
 ### Yale University, 2025 - present
 
-I worked with the [Central American - Caribbean Bridge in Astrophysics](https://cencabridgeastro.weebly.com/) program to teach two professional development workshops for undergraduate students interested in astrophysics and astronomy. The program is a virtual summer mentoring experience for Central America and the Caribbean students who would not otherwise have the opportunity to participate in undergraduate research. Recently, CENCA BRIDGE, in partnership with the NRAO, was awarded a five year grant from the Simons Foundation to continue making the fields of astrophysics and astronomy more accessible.
+I worked with the [Central American - Caribbean Bridge in Astrophysics](https://cencabridgeastro.weebly.com/) program to teach two professional development workshops for undergraduate students interested in astrophysics and astronomy. The program is a virtual summer mentoring experience for students from Central America and the Caribbean who would not otherwise have the opportunity to participate in undergraduate research. Recently, CENCA BRIDGE, in partnership with the NRAO, was awarded a five-year grant from the Simons Foundation to continue making the fields of astrophysics and astronomy more accessible.
 ___
 
 
 ## Astronomy Research Preparation Seminar (Astro-RPS)
 ### Yale University, 2024 - present
 
-I co-designed a new seminar; Astro-RPS at Yale as an introduction to the python programming language in the context of physics and astrophysics applications. I co-taught the seminar with [Imad Pasha](https://imad-pasha.github.io/), [Yasmeen Asali](https://www.yasmeenasali.com/) and Will Cerny. Because all research nowadays requires the use of extensive programming, in this seminar, we start from square one to build a strong foundation. We cover how to install and navigate the programming ecosystem such as the terminal/shell, before moving into how to create scientific programs in python to carry out calculations one might use in a research project. This seminar was primarily intended for students with little to no exposure to coding or astronomy research. 
+I co-designed a new seminar at Yale, Astro-RPS, as an introduction to the Python programming language in the context of physics and astrophysics applications. I co-taught the seminar with [Imad Pasha](https://imad-pasha.github.io/), [Yasmeen Asali](https://www.yasmeenasali.com/) and Will Cerny. Because all research nowadays requires the use of extensive programming, in this seminar, we start from square one to build a strong foundation. We cover how to install and navigate the programming ecosystem such as the terminal/shell, before moving into how to create scientific programs in Python to carry out calculations one might use in a research project. This seminar was primarily intended for students with little to no exposure to coding or astronomy research. 
  
- Our goal is to better prepare students for programming-based courses as well as summer research positions. This year was the first year we taught the seminar and we are happy to report that several RPS students are currenlty working on research over the summer! If you would like to learn more please reach out and visit our [teaching materials page](https://astro-rps.github.io/)
+ Our goal is to better prepare students for programming-based courses as well as summer research positions. After our first year teaching the seminar, we were happy to report that several RPS students went on to do research over the summer! If you would like to learn more, please reach out or visit our [teaching materials page](https://astro-rps.github.io/).
 
 ___
 
@@ -36,7 +36,7 @@ ___
 ## Flipped Science Fair
 ### Yale University, 2023
 
-Yale Openlabs is a graduate student organization aimed at outreach to the local New Haven community. In 2023 I participated in a Flipped Science Fair Event for middle school students interested in STEM!
+Yale Openlabs is a graduate student organization aimed at outreach to the local New Haven community. In 2023 I participated in a Flipped Science Fair event for middle school students interested in STEM!
 
 Arguably the best poster at the event...
 <br/><img src='/images/flipped.webp' width="600">

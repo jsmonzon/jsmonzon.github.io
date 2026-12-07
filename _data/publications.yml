@@ -1,0 +1,21 @@
+# One entry per paper. `bibcode` is the paper's SciX (NASA ADS) identifier,
+# from the end of its SciX URL: https://scixplorer.org/abs/<bibcode>/abstract
+# An arXiv bibcode is fine: the weekly update swaps in the published
+# journal version once SciX has it.
+#
+# To add a paper: add an entry here, then put
+#   {% include paper-links.html id="the-id" %}
+# under its abstract on _pages/publications.md.
+
+- id: accreted-halos-2026
+  title: "Statistical Predictions of the Accreted Stellar Halos around Milky Way-Like Galaxies"
+  bibcode: "2026arXiv260118954M"
+- id: shmr-2024
+  title: "Constraining the Low Mass End of the Stellar Halo Mass Relation with Surveys of Satellite Galaxies"
+  bibcode: "2024arXiv241002873M"
+- id: orion-irc2-2023
+  title: "The Mid-infrared Molecular Inventory toward Orion IRc2"
+  bibcode: "2023ApJ...945...26N"
+- id: igm-opacity-2020
+  title: "Effective Opacity of the Intergalactic Medium from Galaxy Spectra Analysis"
+  bibcode: "2020AJ....160...37M"

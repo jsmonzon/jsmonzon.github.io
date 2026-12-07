@@ -7,9 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am a 6th-year Astronomy Ph.D Candidate at [Yale University](https://astronomy.yale.edu/), advised by [Frank van den Bosch](https://campuspress.yale.edu/vdbosch/). 
+I am an Astronomy Ph.D. candidate at [Yale University](https://astronomy.yale.edu/), advised by [Frank van den Bosch](https://campuspress.yale.edu/vdbosch/). 
 
-I work primarily on the connection between galaxies and their dark matter halos. I am particularly interested in how low-mass/faint galaxy systems can be used to constrain cosmology. Currently, I am investigating how the abundace of dark matter subhalos correlate with secondary host halo properties. I am passionate about data science and love to learn new programming skills. I am a big advocate of DEI in the field of astronomy and am an active member of several related organizations and initiatives. 
+I work primarily on the connection between galaxies and their dark matter halos. I am particularly interested in how low-mass/faint galaxy systems can be used to constrain cosmology. Currently, I am investigating how the abundance of dark matter subhalos correlates with secondary host halo properties. I am passionate about data science and love to learn new programming skills. I am a big advocate of DEI in the field of astronomy and am an active member of several related organizations and initiatives. 
 
 I grew up in Sacramento, California and am the youngest of three brothers. I received my B.S. from UC Santa Cruz (go slugs!) and did two years of post-grad research at NASA Ames. Outside of academia, I enjoy bouldering, volleyball, and I teach salsa + bachata dancing. 
 

@@ -1,12 +1,12 @@
 ---
 title: "Effective Opacity of the Intergalactic Medium from Galaxy Spectra Analysis"
-excerpt: "Click above to learn about my undedrgraduate work at UC Santa Cruz <br/><img src='/images/IGM.webp'>"
+excerpt: "Click above to learn about my undergraduate work at UC Santa Cruz <br/><img src='/images/IGM.webp'>"
 collection: portfolio
 ---
 
 The intergalactic medium (IGM) is a diffuse gas, mainly consisting of ionized hydrogen and helium, that permeates the space between galaxies in the large-scale cosmic web. It is the IGM and not
-the galaxies it surrounds, that governs the large-scale structure of the universe. The IGM is highly ionized by the extragalactic ultraviolet background (EUVB) radiation field and takes the form of a diffuse plasma. The trace fraction of hydrogen gas that remains neutral is responsible for attenuating the radiation from the EUVB and producing the Lyα forest. We use composite spectra of 281 Lyman-break galaxies the COSMOS Lyα Mapping And
-Tomographic Observations (CLAMATO) survey to estimate the effective opacity of this nuetral fraction.
+the galaxies it surrounds, that governs the large-scale structure of the universe. The IGM is highly ionized by the extragalactic ultraviolet background (EUVB) radiation field and takes the form of a diffuse plasma. The trace fraction of hydrogen gas that remains neutral is responsible for attenuating the radiation from the EUVB and producing the Lyα forest. We use composite spectra of 281 Lyman-break galaxies from the COSMOS Lyα Mapping And
+Tomographic Observations (CLAMATO) survey to estimate the effective opacity of this neutral fraction.
 
 You can find the abstract on the [publications tab!](../../publications/)
 
