@@ -1,8 +1,28 @@
-<script async src="https://www.googletagmanager.com/gtag/js?id={{site.analytics.google.tracking_id}}"></script>
+{% comment %}
+  Google Analytics 4. Turned on by `analytics.google.tracking_id` in _config.yml.
+  Only loads on the live site (GitHub Pages builds in "production"), so local
+  previews with `jekyll serve` are never counted.
+  Besides page views it sends two named events:
+    cv_download  - someone clicked a link to the CV PDF
+    paper_click  - someone clicked "Read the paper on SciX" (paper_title says which)
+{% endcomment %}
+{% if site.analytics.google.tracking_id and jekyll.environment == "production" %}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ site.analytics.google.tracking_id }}"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', '{{ site.analytics.google.tracking_id }}');
 
-  gtag('config', '{{site.analytics.google.tracking_id}}');
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (/JSM_CV\.pdf/i.test(href)) {
+      gtag('event', 'cv_download', { link_url: a.href });
+    } else if (a.dataset.paper) {
+      gtag('event', 'paper_click', { paper_title: a.dataset.paper, link_url: a.href });
+    }
+  });
 </script>
+{% endif %}
